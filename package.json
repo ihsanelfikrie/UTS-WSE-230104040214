@@ -1,0 +1,23 @@
+{
+  "name": "uts-wse-230104040214",
+  "version": "1.0.0",
+  "description": "UTS Web Service Engineering - Muhammad Nur Ihsan",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon app.js"
+  },
+  "keywords": [
+    "rest",
+    "api",
+    "express"
+  ],
+  "author": "Muhammad Nur Ihsan - 230104040214",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
